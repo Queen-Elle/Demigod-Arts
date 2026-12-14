@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signature works | Demigod Arts</title>
+  <meta name="description" content="Demigod Arts signature works in burgundy and gold.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Demigod Arts home">
+      <!-- LOGO: replace the span with <img src="images/logo.png" alt="" class="logo"> -->
+      <span class="logo-slot" aria-hidden="true">Logo</span>
+      <span class="brand-name">Demigod Arts</span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="signature.html" aria-current="page">Signature works</a>
+      <a href="colour.html">The Spectrum</a>
+      <a href="commission.html">Commission</a>
+      <a href="index.html#about">About</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+      <a href="artist.html">Meet The Artist</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro wrap">
+      <h1>Signature works</h1>
+      <p class="lead">The brand collection, made in burgundy and gold.</p>
+    </section>
+
+    <section class="wrap page-body" aria-label="Artworks">
+      <div class="filters" role="group" aria-label="Filter artworks">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="painting" aria-pressed="false">Paintings</button>
+        <button data-filter="drawing" aria-pressed="false">Drawings</button>
+        <button data-filter="body" aria-pressed="false">Body art</button>
+        <button data-filter="other" aria-pressed="false">Others</button>
+      </div>
+
+      <!-- To add a piece: copy a <figure>, put <img src="images/name.jpg" alt="..."> inside .arch
+           and edit the caption. data-type: painting, drawing, body or other. -->
+      <div class="gallery">
+        <figure data-type="painting">
+          <div class="arch"><span>Painting</span></div>
+          <figcaption>Untitled painting<small>Medium and size</small></figcaption>
+        </figure>
+        <figure data-type="drawing">
+          <div class="arch"><span>Drawing</span></div>
+          <figcaption>Untitled drawing<small>Medium and size</small></figcaption>
+        </figure>
+        <figure data-type="body">
+          <div class="arch"><span>Body art</span></div>
+          <figcaption>Untitled body art<small>Medium and size</small></figcaption>
+        </figure>
+        <figure data-type="painting">
+          <div class="arch"><span>Painting</span></div>
+          <figcaption>Untitled painting<small>Medium and size</small></figcaption>
+        </figure>
+        <figure data-type="drawing">
+          <div class="arch"><span>Drawing</span></div>
+          <figcaption>Untitled drawing<small>Medium and size</small></figcaption>
+        </figure>
+        <figure data-type="body">
+          <div class="arch"><span>Body art</span></div>
+          <figcaption>Untitled body art<small>Medium and size</small></figcaption>
+        </figure>
+      </div>
+      <p class="empty" hidden>No pieces in this category yet. <a href="commission.html?style=signature">Commission one.</a></p>
+
+      <div class="next">
+        <a class="btn btn-solid" href="commission.html?style=signature">Commission a piece like these</a>
+        <a class="btn" href="colour.html">See The Spectrum</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="footer-mark">Demigod Arts</p>
+    <p>&copy; <span id="year">2026</span> Demigod Arts</p>
+    <a href="#main">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

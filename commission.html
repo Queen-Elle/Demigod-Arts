@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commission a piece | Demigod Arts</title>
+  <meta name="description" content="Send us your picture and commission a piece from Demigod Arts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Demigod Arts home">
+      <!-- LOGO: replace the span with <img src="images/logo.png" alt="" class="logo"> -->
+      <span class="logo-slot" aria-hidden="true">Logo</span>
+      <span class="brand-name">Demigod Arts</span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="signature.html">Signature works</a>
+      <a href="colour.html">The Spectrum</a>
+      <a href="commission.html" aria-current="page">Commission</a>
+      <a href="index.html#about">About</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro wrap">
+      <h1>Commission a piece</h1>
+      <p class="lead">Send us the picture you want made, whether a family portrait, a person or an idea, and choose your frame size.</p>
+    </section>
+
+    <section class="wrap price-list" aria-labelledby="prices-title">
+      <h2 id="prices-title">Price list</h2>
+      <!-- Replace these rows with your real frame sizes and prices -->
+      <table>
+        <thead><tr><th scope="col">Frame size</th><th scope="col">Price</th></tr></thead>
+        <tbody>
+          <tr><td>Size one</td><td>To be added</td></tr>
+          <tr><td>Size two</td><td>To be added</td></tr>
+          <tr><td>Size three</td><td>To be added</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="wrap page-body">
+      <form class="commission" id="commission" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New commission request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label class="full upload">Your picture
+          <input type="file" name="attachment" accept="image/*" required>
+        </label>
+        <label class="full upload">Second picture (optional)
+          <input type="file" name="attachment2" accept="image/*">
+        </label>
+        <div class="full previews" id="previews"></div>
+
+        <label>Your name
+          <input name="name" autocomplete="name" required>
+        </label>
+        <label>Phone or email
+          <input name="contact" required>
+        </label>
+        <label>Type of work
+          <select name="type" required>
+            <option value="">Choose one</option>
+            <option>Painting</option>
+            <option>Drawing</option>
+            <option>Body art</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Colours
+          <select name="colours">
+            <option value="Signature burgundy and gold">Signature burgundy and gold</option>
+            <option value="Custom colours">Custom colours</option>
+          </select>
+        </label>
+        <!-- Match these options to your price list -->
+        <label id="frame-field">Frame size
+          <select name="frame_size" required>
+            <option value="">Choose one</option>
+            <option>Size one</option>
+            <option>Size two</option>
+            <option>Size three</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label id="placement-field" hidden>Placement on the body
+          <input name="placement" disabled>
+        </label>
+        <label>Date needed
+          <input name="date_needed" type="date" required>
+        </label>
+        <label class="full">Additional details
+          <textarea name="additional_details" rows="5"></textarea>
+        </label>
+        <div class="full actions">
+          <button class="btn btn-solid">Send request</button>
+        </div>
+        <p class="full form-note" id="status" role="status"></p>
+        <p class="full form-note">Questions first? <a href="contact.html">Contact us</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="footer-mark">Demigod Arts</p>
+    <p>&copy; <span id="year">2026</span> Demigod Arts</p>
+    <a href="#main">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

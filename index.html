@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demigod Arts | Paintings, drawings and body art</title>
+  <meta name="description" content="Demigod Arts is an art brand making paintings, drawings, body art and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Demigod Arts home">
+      <!-- LOGO: replace the span with <img src="images/logo.png" alt="" class="logo"> -->
+      <span class="logo-slot" aria-hidden="true">Logo</span>
+      <span class="brand-name">Demigod Arts</span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="signature.html">Signature works</a>
+      <a href="colour.html">The Spectrum</a>
+      <a href="commission.html">Commission</a>
+      <a href="index.html#about">About</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+      <a href="artist.html">Meet The Artist</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <h1>Demigod Arts</h1>
+      <p class="lead">Paintings, drawings and body art, made by hand, on canvas, paper and skin.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#work">See the works</a>
+        <a class="btn" href="commission.html">Commission a piece</a>
+      </div>
+
+      <!-- THREE FEATURED IMAGES: put <img src="images/name.jpg" alt="Describe the piece">
+           inside each .arch. The middle one can be your main logo. -->
+      <div class="triptych">
+        <div class="arch side"><span>Featured work</span></div>
+        <div class="arch"><span>Featured artwork or main logo</span></div>
+        <div class="arch side"><span>Featured work</span></div>
+      </div>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title" class="section-title">The collections</h2>
+      <div class="collections">
+        <a href="signature.html">
+          <!-- cover: <img src="images/signature-cover.jpg" alt=""> -->
+          <div class="cover"><span>Signature cover image</span></div>
+          <div class="caption"><h3>Signature works</h3><p>Made in burgundy and gold</p></div>
+        </a>
+        <a href="colour.html">
+          <!-- cover: <img src="images/spectrum-cover.jpg" alt=""> -->
+          <div class="cover"><span>Spectrum cover image</span></div>
+          <div class="caption"><h3>The Spectrum</h3><p>Every colour beyond burgundy and gold</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="crafts">
+      <h2>What we do</h2>
+      <dl class="crafts">
+        <div><dt>Paintings</dt><dd>Original pieces on canvas and other surfaces, including commissions.</dd></div>
+        <div><dt>Drawings</dt><dd>Portraits, sketches and detailed studies on paper.</dd></div>
+        <div><dt>Body art</dt><dd>Designs painted on skin for shoots, events and celebrations.</dd></div>
+        <div><dt>And more</dt><dd>Have something unusual in mind? Tell us about it.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section wrap about" id="about">
+      <h2>About the brand</h2>
+      <p>Demigod Arts is a home for work that sits between the everyday and the mythic. Every piece starts by hand and is made to be looked at twice.</p>
+    </section>
+
+    <section class="section wrap contact" id="contact">
+      <h2>Commission a piece</h2>
+      <p>Tell us what you want made, its size and when you need it.</p>
+      <a class="btn btn-solid" href="commission.html">Start your request</a>
+      <p class="socials"><a href="contact.html">Contact us</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="footer-mark">Demigod Arts</p>
+    <p>&copy; <span id="year">2026</span> Demigod Arts</p>
+    <a href="#main">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
