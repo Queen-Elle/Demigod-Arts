@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Murals | Demigod Arts</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Murals, by request from Demigod Arts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Demigod Arts home">
+      <!-- LOGO: replace the span with <img src="images/logo.png" alt="" class="logo"> -->
+      <span class="logo-slot" aria-hidden="true">Logo</span>
+      <span class="brand-name">Demigod Arts</span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="signature.html">Signature works</a>
+      <a href="colour.html">The Spectrum</a>
+      <a href="commission.html">Commission</a>
+      <a href="index.html#about">About</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+      <a href="artist.html">Meet The Artist</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro wrap">
+      <h1>Murals</h1>
+      <p class="lead">Large works painted directly on your walls, made to commission.</p>
+    </section>
+
+    <section class="wrap" aria-label="Past work">
+      <div class="gallery wide">
+        <figure>
+          <div class="arch"><span>Mural</span></div>
+          <figcaption>Untitled mural<small>Location</small></figcaption>
+        </figure>
+        <figure>
+          <div class="arch"><span>Mural</span></div>
+          <figcaption>Untitled mural<small>Location</small></figcaption>
+        </figure>
+        <figure>
+          <div class="arch"><span>Mural</span></div>
+          <figcaption>Untitled mural<small>Location</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap page-body request">
+      <h2>Make a request</h2>
+      <form class="commission" id="commission" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New mural request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="full upload">Photo of the wall
+          <input type="file" name="attachment" accept="image/*" required>
+        </label>
+        <label class="full upload">Picture or idea you want painted (optional)
+          <input type="file" name="attachment2" accept="image/*">
+        </label>
+        <div class="full previews" id="previews"></div>
+        <label>Your name
+          <input name="name" autocomplete="name" required>
+        </label>
+        <label>Phone or email
+          <input name="contact" required>
+        </label>
+        <label>Wall size
+          <input name="wall_size" required>
+        </label>
+        <label>Location
+          <input name="location" required>
+        </label>
+        <label>Date needed
+          <input name="date_needed" type="date" required>
+        </label>
+        <label class="full">Additional details
+          <textarea name="additional_details" rows="5"></textarea>
+        </label>
+        <div class="full actions">
+          <button class="btn btn-solid">Send request</button>
+        </div>
+        <p class="full form-note" id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="footer-mark">Demigod Arts</p>
+    <p>&copy; <span id="year">2026</span> Demigod Arts</p>
+    <a href="private.html">By request</a>
+    <a href="#main">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

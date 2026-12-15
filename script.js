@@ -61,13 +61,13 @@ if (form) {
   if (EMAIL) form.action = `https://formsubmit.co/${EMAIL}`;
   fields._next.value = new URL('thank-you.html', location.href).href;
 
-  if (new URLSearchParams(location.search).get('style') === 'colour') {
+  if (new URLSearchParams(location.search).get('style') === 'colour' && fields.colours) {
     fields.colours.value = 'Custom colours';
   }
 
-  // Body art has a placement instead of a frame size
-  fields.type.addEventListener('change', () => {
-    const body = fields.type.value === 'Body art';
+  // Tattoos have a placement instead of a frame size
+  fields.type?.addEventListener('change', () => {
+    const body = fields.type.value === 'Tattoo';
     document.querySelector('#frame-field').hidden = body;
     document.querySelector('#placement-field').hidden = !body;
     fields.frame_size.disabled = body;

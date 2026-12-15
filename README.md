@@ -1,6 +1,6 @@
 # Demigod Arts
 
-Website for Demigod Arts, an art brand working in paintings, drawings, body art and more. It showcases the work and invites commissions.
+Website for Demigod Arts, an art brand working in paintings, drawings, tattoos and more. It showcases the work and invites commissions.
 
 ## Features
 
@@ -26,6 +26,7 @@ index.html       Home page
 signature.html   Burgundy and gold works
 colour.html      The Spectrum: other colours
 commission.html  Price list and commission form
+artist.html      Meet the artist
 contact.html     WhatsApp, email and Instagram
 team.html        Founder, manager and team
 thank-you.html   Shown after a request is sent

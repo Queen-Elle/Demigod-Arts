@@ -170,6 +170,12 @@ figcaption small { display: block; font: 300 .72rem/2.2 var(--body); text-transf
 .person h2 { font-size: 2.1rem; }
 .person .role { font-size: .74rem; text-transform: uppercase; letter-spacing: .22em; margin-block: .4rem .9rem; }
 
+/* By request */
+.collections h2 { font-size: clamp(2rem, 4vw, 3.2rem); margin: 0; }
+.gallery.wide .arch { aspect-ratio: 4 / 3; }
+.request { padding-top: var(--space); }
+.request h2 { font-size: 2.4rem; text-align: center; margin-bottom: 3rem; }
+
 /* Footer */
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 4rem 2.5rem; border-top: 1px solid var(--line); font-size: .8rem; }
 .footer-mark { width: 100%; text-align: center; font-size: clamp(2rem, 7vw, 5rem); text-transform: uppercase; letter-spacing: .2em; margin-bottom: 2.5rem; }
