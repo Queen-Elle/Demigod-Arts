@@ -38,7 +38,7 @@ h1, h2, h3, dt, .brand-name, .footer-mark {
 /* Header: centred wordmark with the menu beneath */
 .site-header { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; padding-block: 2rem 1.25rem; border-bottom: 1px solid var(--line); }
 .brand { display: flex; flex-direction: column; align-items: center; gap: .6rem; text-decoration: none; }
-.logo { width: 56px; height: 56px; object-fit: contain; }
+.logo { width: auto; height: 76px; object-fit: contain; }
 .logo-slot { width: 56px; height: 56px; border: 1px dashed var(--line); border-radius: 50%; display: grid; place-items: center; font-size: .7rem; }
 .brand-name { font-size: 1.7rem; text-transform: uppercase; letter-spacing: .38em; margin-right: -.38em; }
 
@@ -192,6 +192,8 @@ figcaption small { display: block; font: 300 .72rem/2.2 var(--body); text-transf
 .collections .caption p { color: #7a5a26; }
 @media (max-width: 760px) { .gallery .arch img { inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); } }
 
+.hero-logo { width: 100%; height: auto; }
+
 /* Footer */
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 4rem 2.5rem; border-top: 1px solid var(--line); font-size: .8rem; }
 .footer-mark { width: 100%; text-align: center; font-size: clamp(2rem, 7vw, 5rem); text-transform: uppercase; letter-spacing: .2em; margin-bottom: 2.5rem; }
@@ -200,7 +202,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 @media (max-width: 760px) {
   .site-header { flex-direction: row; flex-wrap: wrap; justify-content: space-between; padding-block: 1.25rem; }
   .brand { flex-direction: row; }
-  .logo, .logo-slot { width: 44px; height: 44px; }
+  .logo { height: 52px; }
   .brand-name { font-size: 1.15rem; letter-spacing: .24em; }
   .menu-btn { display: block; }
   nav { display: none; width: 100%; flex-direction: column; align-items: center; padding-top: .5rem; }
