@@ -27,6 +27,7 @@ signature.html   Burgundy and gold works
 colour.html      The Spectrum: other colours
 commission.html  Price list and commission form
 artist.html      Meet the artist
+work.html        Work with us (interior designers and studios)
 contact.html     WhatsApp, email and Instagram
 team.html        Founder, manager and team
 thank-you.html   Shown after a request is sent

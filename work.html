@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work with us | DemigodArts</title>
+  <meta name="description" content="Interior designers, architects and studios: commission art for a space with DemigodArts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="DemigodArts home">
+      <img class="logo" src="images/logo-header.png" alt="" width="56" height="72">
+      <span class="brand-name">DemigodArts</span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="signature.html">Signature works</a>
+      <a href="colour.html">The Spectrum</a>
+      <a href="commission.html">Commission</a>
+      <a href="work.html" aria-current="page">Work with us</a>
+      <a href="index.html#about">About</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+      <a href="artist.html">Meet The Artist</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro wrap">
+      <h1>Work with us</h1>
+      <p class="lead">For interior designers, architects and studios commissioning art for a space.</p>
+    </section>
+
+    <section class="wrap" aria-labelledby="consult-title">
+      <h2 id="consult-title" class="plain-title">Book a consultation</h2>
+      <p class="centred">Talk through your project with us first, then send a brief when you are ready.</p>
+      <dl class="crafts contact-list">
+        <div><dt>WhatsApp</dt><dd><a data-contact="whatsapp">Number to be added</a></dd></div>
+        <div><dt>Email</dt><dd><a data-contact="email">Email to be added</a></dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap page-body request" aria-labelledby="brief-title">
+      <h2 id="brief-title">Send a project brief</h2>
+      <p class="centred note">Interior projects stay private, so you will not find them in our galleries or on social media.</p>
+      <form class="commission" id="commission" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New project enquiry (work with us)">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Your name
+          <input name="name" autocomplete="name" required>
+        </label>
+        <label>Studio or company
+          <input name="company" autocomplete="organization">
+        </label>
+        <label>Phone or email
+          <input name="contact" required>
+        </label>
+        <label>Project type
+          <select name="project_type" required>
+            <option value="">Choose one</option>
+            <option>Interior design</option>
+            <option>Hospitality or commercial space</option>
+            <option>Private residence</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Project location
+          <input name="location" required>
+        </label>
+        <label>Target date
+          <input name="target_date" type="date">
+        </label>
+        <label class="full">About the project
+          <textarea name="project_details" rows="6" required></textarea>
+        </label>
+        <label class="full upload">Plans, mood boards or photos (optional)
+          <input type="file" name="attachment" accept="image/*,.pdf">
+        </label>
+        <label class="full upload">Another file (optional)
+          <input type="file" name="attachment2" accept="image/*,.pdf">
+        </label>
+        <div class="full previews" id="previews"></div>
+        <div class="full actions">
+          <button class="btn btn-solid">Send project brief</button>
+        </div>
+        <p class="full form-note" id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="footer-mark">DemigodArts</p>
+    <p>&copy; <span id="year">2026</span> DemigodArts</p>
+    <a href="private.html">By request</a>
+    <a href="#main">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

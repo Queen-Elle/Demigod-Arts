@@ -194,6 +194,18 @@ figcaption small { display: block; font: 300 .72rem/2.2 var(--body); text-transf
 
 .hero-logo { width: 100%; height: auto; }
 
+/* Quiet link, work page, studio gallery */
+.quiet { margin-top: 2rem; }
+.quiet a { font: 300 .72rem var(--body); text-transform: uppercase; letter-spacing: .26em; text-decoration: none; opacity: .75; border-bottom: 1px solid transparent; padding-bottom: .25rem; transition: opacity .35s, border-color .35s; }
+.quiet a:hover { opacity: 1; border-bottom-color: var(--gold); }
+.plain-title { font-size: clamp(2rem, 4vw, 2.8rem); text-align: center; margin-bottom: 1rem; }
+.centred { text-align: center; max-width: 36rem; margin: 0 auto 2.5rem; }
+.centred.note { font-style: italic; margin-bottom: 3rem; }
+.bio { padding-bottom: 0; }
+.studio h2 { font-size: clamp(2rem, 4vw, 2.8rem); text-align: center; margin-bottom: 3rem; }
+.gallery.studio-grid figure:nth-child(n) { margin-top: 0; }
+.studio-grid .arch { aspect-ratio: 4 / 5; }
+
 /* Footer */
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 4rem 2.5rem; border-top: 1px solid var(--line); font-size: .8rem; }
 .footer-mark { width: 100%; text-align: center; font-size: clamp(2rem, 7vw, 5rem); text-transform: uppercase; letter-spacing: .2em; margin-bottom: 2.5rem; }

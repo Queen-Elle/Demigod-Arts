@@ -77,7 +77,7 @@ if (form) {
 
   files.forEach((input) => input.addEventListener('change', () => {
     status.textContent = '';
-    previews.replaceChildren(...[...files].filter((f) => f.files[0]).map((f) => {
+    previews.replaceChildren(...[...files].filter((f) => f.files[0]?.type.startsWith('image/')).map((f) => {
       const img = new Image();
       img.src = URL.createObjectURL(f.files[0]);
       img.alt = `Selected picture: ${f.files[0].name}`;
